@@ -17,4 +17,4 @@ Reemplazar `$HOME/yangee` por el directorio deseado.
 1. `go build`
 1. `./Yng_Servicios`
 
-Si salió todo bien, aparecerá en terminal: `2016/10/03 17:00:00 Yangee API Service`
+Si la instalación fue exitosa, aparecerá en terminal: `2016/10/03 17:00:00 Yangee API Service`
