@@ -18,3 +18,5 @@ Reemplazar `$HOME/yangee` por el directorio deseado.
 1. `./Yng_Servicios`
 
 Si la instalación fue exitosa, aparecerá en terminal: `2016/10/03 17:00:00 Yangee API Service`
+
+Por el momento, el método utilizado para armar la base de datos se encuentra en [README.md](https://github.com/pgmonzon/Yng_Servicios/blob/master/README.md)
